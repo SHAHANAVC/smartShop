@@ -1,0 +1,191 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+/* shopregistration */
+.shop{
+    text-shadow: 7px 7px 10px rgba(4, 98, 192, 0.644);
+}
+.shopform{
+    /* border: 1px solid #456; */
+    /* background: linear-gradient(rgba(104, 77, 98, 0.596) ,rgba(248, 246, 103, 0.747)); */
+    box-shadow: 0px 0px 15px rgba(192, 21, 35, 0.493);
+}
+/* home */
+.rs{
+    font-size: xx-large;
+    /* text-shadow: -2px 0px 5px rgba(39, 28, 26, 0.808); */
+}
+/* .slide-in {
+    animation: slideIn 2s ease-out forwards;
+  }
+  
+  @keyframes slideIn {
+    from {
+      transform: translateY(-100%);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  } */
+
+  /* baclground image of homepage */
+  .bghome{
+    min-height: 100vh;
+    /* background:linear-gradient(rgba(78, 87, 98, 0.336) , rgba(78,87,98,.98)) ,url(https://ecommercephotographyindia.com/info/wp-content/uploads/2022/01/Photography-Equipment-.jpg); */
+    /* background-image:url(https://ecommercephotographyindia.com/info/wp-content/uploads/2022/01/Photography-Equipment-.jpg) ; */
+     background: url("https://content3.jdmagicbox.com/v2/comp/delhi/v7/011pxx11.xx11.210812153058.m3v7/catalogue/the-new-shop-mehrauli-delhi-chinese-fast-food-delivery-services-71wkfnc5v2.jpg")
+    no-repeat center center/cover;
+  height: auto;
+  width: 100%;
+  }
+  /* loginform page */
+  .login{
+    /* height: ; */
+    /* border: 2px solid #f00; */
+    background-color: #c4c0c085;
+    border-radius: 10px;
+    /* box-shadow: 0px 0px 20px rgba(255, 0, 0, 0.616); */
+  }
+  /* admin view complaints */
+  .admin-complaint-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+  }
+  h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .loading {
+    text-align: center;
+    color: #555;
+  }
+  
+  .error-message {
+    text-align: center;
+    color: red;
+    font-weight: bold;
+  }
+  
+  .no-complaints {
+    text-align: center;
+    color: #888;
+  }
+  
+  .complaint-list table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+  }
+  
+  .complaint-list table th,
+  .complaint-list table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+  }
+  
+  .complaint-list table th {
+    background-color: #f4f4f4;
+    color: #333;
+  }
+  
+  .complaint-list table tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  
+  .complaint-list table tr:hover {
+    background-color: #f1f1f1;
+  }
+  
+  .complaint-list table td em {
+    color: #999;
+    font-style: italic;
+  }
+  
+  /* Buttons (General Styling) */
+.shop-sidebarbutton {
+  background-color: #2A9D8F;
+  color: #F4F4F9;
+  border: none;
+  padding: 20px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  width: 100%;
+}
+.sidebar ul li button:hover {
+  background-color: #f56b61; /* Hover background */
+  color: #264653; /* Hover text color */
+  transform: translateX(5px); /* Slight movement for hover effect */
+}
+
+
+.link-nav{
+  text-decoration: none;
+  color: #264653;
+}
+.link-nav:hover{
+  color: #f51403;
+}
+
+
+.dashboard-container {
+  margin-left: 230px;
+  margin-top: 90px;
+  padding: 30px;
+}
+
+.top-profile {
+  position: fixed;
+  top: 150px;
+  right: 20px;
+  z-index: 1000;
+}
+
+.welcome-banner {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+  padding: 25px;
+  border-radius: 14px;
+}
+
+.stat-card {
+  border-radius: 14px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.stat-card:hover {
+  transform: translateY(-6px);
+}
+
+.stat-icon {
+  font-size: 40px;
+  color: #4f46e5;
+  margin-bottom: 10px;
+}
+
+.quick-actions h4 {
+  margin-bottom: 15px;
+}
+
+.action-btn {
+  background: #4f46e5;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+}
+
+.action-btn:hover {
+  background: #4338ca;
+}
